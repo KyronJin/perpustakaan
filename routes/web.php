@@ -1,0 +1,15 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+
+Route::get('/', function () {
+    return view('auts.landing');
+});
+
+Route::get('/login', function () {
+    return view('auts.login');
+});
+
+Route::get('/register', function () {
+    return view('auts.register');
+});
